@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" width="960" height="240" role="img" aria-label="ChipTwister V7.5 — 9-Max No-Limit Hold'em Cash Game Policy">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="52%" stop-color="#0d1e22"/>
+      <stop offset="100%" stop-color="#0a101d"/>
+    </linearGradient>
+    <radialGradient id="feltGlow" cx="22%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#059669" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0b1220" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="goldGlow" cx="84%" cy="22%" r="42%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="chipRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="50%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="70%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#a7f3d0"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.5"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="956" height="236" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <!-- Card Background -->
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="960" height="240" fill="url(#bg)"/>
+    <rect x="0" y="0" width="960" height="240" fill="url(#feltGlow)"/>
+    <rect x="0" y="0" width="960" height="240" fill="url(#goldGlow)"/>
+
+    <!-- Subtle decorative grid -->
+    <g stroke="#94a3b8" stroke-opacity="0.05" stroke-width="1">
+      <line x1="0" y1="60" x2="960" y2="60"/>
+      <line x1="0" y1="120" x2="960" y2="120"/>
+      <line x1="0" y1="180" x2="960" y2="180"/>
+      <line x1="240" y1="0" x2="240" y2="240"/>
+      <line x1="480" y1="0" x2="480" y2="240"/>
+      <line x1="720" y1="0" x2="720" y2="240"/>
+    </g>
+
+    <!-- Decorative neural/orbit lines on the right -->
+    <g fill="none" stroke-linecap="round">
+      <path d="M 760 22 C 835 55, 865 115, 945 148" stroke="#10b981" stroke-opacity="0.16" stroke-width="1.5"/>
+      <path d="M 790 218 C 850 175, 882 115, 955 78" stroke="#f59e0b" stroke-opacity="0.16" stroke-width="1.5"/>
+      <circle cx="842" cy="84" r="3" fill="#34d399" fill-opacity="0.45"/>
+      <circle cx="888" cy="126" r="3.5" fill="#fbbf24" fill-opacity="0.45"/>
+      <circle cx="816" cy="174" r="2.5" fill="#34d399" fill-opacity="0.35"/>
+    </g>
+
+    <!-- Subtle floating poker cards watermark on right -->
+    <g transform="translate(790, 48) rotate(11)" opacity="0.14">
+      <rect x="0" y="0" width="76" height="106" rx="10" fill="#1e293b" stroke="#94a3b8" stroke-width="1.5"/>
+      <text x="12" y="26" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700">A</text>
+      <text x="38" y="68" text-anchor="middle" fill="#34d399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="38">&#9824;</text>
+    </g>
+    <g transform="translate(838, 72) rotate(22)" opacity="0.12">
+      <rect x="0" y="0" width="76" height="106" rx="10" fill="#1e293b" stroke="#fbbf24" stroke-width="1.5"/>
+      <text x="12" y="26" fill="#fde68a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700">K</text>
+      <text x="38" y="68" text-anchor="middle" fill="#f59e0b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="36">&#9830;</text>
+    </g>
+  </g>
+
+  <!-- Outer Card Border -->
+  <rect x="2" y="2" width="956" height="236" rx="20" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+
+  <!-- Left Emblem: Chip + Twister Vortex + Spade -->
+  <g transform="translate(132, 120)">
+    <!-- Soft outer aura ring -->
+    <circle cx="0" cy="0" r="76" fill="none" stroke="#10b981" stroke-opacity="0.16" stroke-width="1.5" stroke-dasharray="6 6"/>
+
+    <!-- Twister orbital arcs -->
+    <path d="M -68 -18 A 70 70 0 0 1 48 -52" fill="none" stroke="url(#goldGrad)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 68 18 A 70 70 0 0 1 -48 52" fill="none" stroke="url(#chipRing)" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Poker Chip Outer Disc -->
+    <circle cx="0" cy="0" r="58" fill="#0f172a" stroke="url(#chipRing)" stroke-width="7"/>
+
+    <!-- 8 Poker Chip Edge Stripes -->
+    <g stroke="#f8fafc" stroke-width="4.5" stroke-linecap="butt" opacity="0.88">
+      <line x1="0" y1="-61.5" x2="0" y2="-54.5"/>
+      <line x1="0" y1="54.5" x2="0" y2="61.5"/>
+      <line x1="-61.5" y1="0" x2="-54.5" y2="0"/>
+      <line x1="54.5" y1="0" x2="61.5" y2="0"/>
+      <line x1="-43.5" y1="-43.5" x2="-38.5" y2="-38.5"/>
+      <line x1="38.5" y1="38.5" x2="43.5" y2="43.5"/>
+      <line x1="43.5" y1="-43.5" x2="38.5" y2="-38.5"/>
+      <line x1="-38.5" y1="38.5" x2="-43.5" y2="43.5"/>
+    </g>
+
+    <!-- Inner Dashed Gold Ring -->
+    <circle cx="0" cy="0" r="44" fill="#0b1322" stroke="url(#goldGrad)" stroke-width="1.8" stroke-dasharray="5 4" opacity="0.9"/>
+
+    <!-- Center Spade Silhouette -->
+    <path d="M 0 -24 C -2 -18, -22 -4, -22 7 C -22 15, -15 20, -8 18 C -4 17, -2 14, -1 12 C -2 18, -5 22, -10 25 L 10 25 C 5 22, 2 18, 1 12 C 2 14, 4 17, 8 18 C 15 20, 22 15, 22 7 C 22 -4, 2 -18, 0 -24 Z" fill="url(#chipRing)"/>
+
+    <!-- Neural Center Spark -->
+    <circle cx="0" cy="1" r="4.5" fill="#fde68a"/>
+    <circle cx="-11" cy="7" r="2" fill="#ecfdf5" opacity="0.9"/>
+    <circle cx="11" cy="7" r="2" fill="#ecfdf5" opacity="0.9"/>
+    <line x1="-11" y1="7" x2="0" y2="1" stroke="#ecfdf5" stroke-width="1.2" opacity="0.75"/>
+    <line x1="11" y1="7" x2="0" y2="1" stroke="#ecfdf5" stroke-width="1.2" opacity="0.75"/>
+  </g>
+
+  <!-- Title & Tagline -->
+  <g transform="translate(244, 0)">
+    <!-- Title -->
+    <text x="0" y="98" fill="url(#titleGrad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1">ChipTwister</text>
+
+    <!-- Version Pill -->
+    <g transform="translate(314, 62)">
+      <rect x="0" y="0" width="76" height="34" rx="17" fill="#10b981" fill-opacity="0.18" stroke="#34d399" stroke-width="1.4"/>
+      <text x="38" y="23" text-anchor="middle" fill="#6ee7b7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, monospace" font-size="16" font-weight="700">V7.5</text>
+    </g>
+
+    <!-- Subtitle -->
+    <text x="2" y="136" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="500">Compact 9-Max No-Limit Hold'em Cash Game Policy &amp; Self-Play Engine</text>
+
+    <!-- Feature Pills -->
+    <g transform="translate(0, 160)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+      <rect x="0" y="0" width="114" height="30" rx="8" fill="#1e293b" fill-opacity="0.85" stroke="#334155" stroke-width="1"/>
+      <text x="57" y="20" text-anchor="middle" fill="#e2e8f0">2&#8211;9 Max Cash</text>
+
+      <rect x="124" y="0" width="122" height="30" rx="8" fill="#1e293b" fill-opacity="0.85" stroke="#334155" stroke-width="1"/>
+      <text x="185" y="20" text-anchor="middle" fill="#6ee7b7">1.80M Params</text>
+
+      <rect x="256" y="0" width="134" height="30" rx="8" fill="#1e293b" fill-opacity="0.85" stroke="#334155" stroke-width="1"/>
+      <text x="323" y="20" text-anchor="middle" fill="#fde68a">5.55ms CPU p95</text>
+
+      <rect x="400" y="0" width="118" height="30" rx="8" fill="#1e293b" fill-opacity="0.85" stroke="#334155" stroke-width="1"/>
+      <text x="459" y="20" text-anchor="middle" fill="#cbd5e1">MIT License</text>
+    </g>
+  </g>
+</svg>

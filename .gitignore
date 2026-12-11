@@ -1,0 +1,30 @@
+# Local Python and build outputs
+/.venv/
+/build/
+/dist/
+*.egg-info/
+__pycache__/
+*.py[cod]
+/.pytest_cache/
+/.ruff_cache/
+
+# Run assets and release bundles
+/artifacts/
+/checkpoints/
+/data/
+/model/
+/models/
+/runs/
+*.ckpt
+*.gguf
+*.np[yz]
+*.onnx
+*.pt
+*.pth
+*.safetensors
+*.zip
+
+# Editor and local environment files
+/.env
+/.idea/
+/.vscode/

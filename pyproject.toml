@@ -1,0 +1,59 @@
+[build-system]
+requires = ["hatchling==1.31.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "chiptwister"
+version = "7.5.0"
+description = "Compact postflop policy and self-play training for no-limit Texas hold'em"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "src/pokermodel/fullhouse/upstream/LICENSE"]
+requires-python = ">=3.13,<3.14"
+dependencies = [
+  "eval7==0.1.10",
+  "numpy==2.5.1",
+  "pokerkit==0.7.6",
+  "pydantic==2.13.4",
+]
+
+[project.optional-dependencies]
+cpu = ["torch==2.13.0"]
+cuda = ["torch==2.13.0"]
+
+[project.scripts]
+chiptwister-finetune = "pokermodel.chiptwister_v7.finetune:main"
+chiptwister-train = "pokermodel.chiptwister_v7.pipeline:main"
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
+
+[tool.uv]
+conflicts = [[{ extra = "cpu" }, { extra = "cuda" }]]
+
+[tool.uv.sources]
+torch = [
+  { index = "pytorch-cpu", extra = "cpu" },
+  { index = "pytorch-cu130", extra = "cuda" },
+]
+
+[tool.uv.extra-build-dependencies]
+eval7 = ["Cython>=3,<4"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pokermodel"]
+
+[tool.ruff]
+extend-exclude = ["src/pokermodel/fullhouse/upstream"]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
